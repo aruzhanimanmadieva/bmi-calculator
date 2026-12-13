@@ -138,10 +138,10 @@ node server.js
 
 5. Open `http://localhost:3000` in your browser.
 
-## 12. Conclusion
+## 12. Summary
 
-In this assignment, I learned how to work with Node.js and Express.
+In this assignment I learned how to create an Express server, make GET and POST routes and read data from a form. I also learned that the data must be checked on the server, because the check in the HTML form can be skipped.
 
-I learned how to create routes, get data from a form, check input values, and calculate BMI.
+The most interesting part for me was seeing how the form sends data to the server and how the server sends back a page with the result. The task was clear and I had no big problems.
 
-I also practiced using HTML and CSS.
+Later I would like to add height in centimeters and move the HTML to separate files.
